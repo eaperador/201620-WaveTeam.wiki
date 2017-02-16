@@ -1,0 +1,210 @@
+<table>
+	<thead>
+		<tr>
+			<td>Entidad</td>
+			<td>Requerimiento</td>
+			<td>Postman</td>
+			<td>Aplicaci&oacute;n Web</td>
+			<td>Descripci&oacute;n del problema</td>
+		</tr>
+		</thead>
+		<tbody>
+		<tr>
+			<td>M&eacute;dico</td>
+			<td>Ver información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>M&eacute;dico</td>
+			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona / Esta mal implementado, busca dentro de la lista pero no solicita la información al servidor</td>
+			<td>Se hace uso de las librerias de angular para realizar una busqueda dentro de la lista de médicos, pero no se usa el servicio GET al servidor</td>
+		</tr>
+		<tr>
+			<td>M&eacute;dico</td>
+			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>M&eacute;dico</td>
+			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona/ A medias</td>
+			<td>Funciona/ A medias</td>
+			<td>La solicitud modifica adecuadamente la información del médico pero duplica el registro de especialidad en la base de datos, esto se debe a que la implementaci&oacute;n de la relaci&oacute;n entre m&eacute;dico y especializaci&oacute;n está mal hecha</td>
+		</tr>
+		<tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>Paciente</td>
+			<td>Ver información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Paciente</td>
+			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>No implementado</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Paciente</td>
+			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>No implementado</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Paciente</td>
+			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>Cita</td>
+			<td>Programar una cita</td>
+			<td>No Funciona</td>
+			<td>No Funciona</td>
+			<td>Está mal implementada la relación entre médico, paciente y cita, desde el front esta mal hecha la implementación también</td>
+		</tr>
+		<tr>
+			<td>Cita</td>
+			<td>Ver información de una cita</td>
+			<td>Funciona</td>
+			<td>Funciona en el módulo de administrador/No Funciona Desde paciente</td>
+			<td>Cuando se llama al paciente carga unas citas dummy, no esta implementado el llamado al servicio correcto</td>
+		</tr>
+		<tr>
+			<td>Cita</td>
+			<td>Cancelar una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Cita</td>
+			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona a medias</td>
+			<td>Se hace uso de las librerias de angular para realizar una busqueda dentro de la lista de citas pero no se usa el servicio GET al servidor</td>
+		</tr>
+		<tr>
+			<td>Cita</td>
+			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>Consultorio</td>
+			<td>Crear consultorio</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>Tiene un pequeño error en el modelo de datos, dos campos para nombre "name" y "nombre" y solo guarda el dato en el campo "name"</td>
+		</tr>
+		<tr>
+			<td>Consultorio</td>
+			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Consultorio</td>
+			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona a medias</td>
+			<td>Se hace uso de las librerias de angular para realizar una busqueda dentro de la lista de citas pero no se usa el servicio GET al servidor</td>
+		</tr>
+		<tr>
+			<td>Consultorio</td>
+			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>Especialidad</td>
+			<td>Crear una especialidad</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Especialidad</td>
+			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Especialidad</td>
+			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>No implementado</td>
+			<td>No se realizo la Implementación del modulo de consulta de especialidad</td>
+		</tr>
+		<tr>
+			<td>Especialidad</td>
+			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td colspan="5"></td>
+		</tr>
+		<tr>
+			<td>Consultas Historicas</td>
+			<td>Agregar Una Consulta Historica</td>
+			<td>No Funciona</td>
+			<td>No funciona</td>
+			<td>El metodo POST del archivo resource está mal implementado</td>
+		</tr>
+		<tr>
+			<td>Consultas Historicas</td>
+			<td>Consultar una consulta historica</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Consultas Historicas</td>
+			<td>Buscar una consulta historica</td>
+			<td>Funciona</td>
+			<td>No implementado</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Consultas Historicas</td>
+			<td>Actualizar una consulta historica</td>
+			<td>No Funciona</td>
+			<td>No funciona</td>
+			<td>Servicio PUT no implementado</td>
+		</tr>
+		<tr>
+			<td>Consultas Historicas</td>
+			<td>Borrar una consulta historica</td>
+			<td>Funciona</td>
+			<td>No implementado</td>
+			<td>N/A</td>
+		</tr>
+	</tbody>
+</table>

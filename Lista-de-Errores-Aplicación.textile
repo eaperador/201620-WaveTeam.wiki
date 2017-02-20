@@ -2,6 +2,7 @@
 	<thead>
 		<tr>
 			<td>Entidad</td>
+			<td>Servicio</td>
 			<td>Requerimiento</td>
 			<td>Postman</td>
 			<td>Aplicaci&oacute;n Web</td>
@@ -11,6 +12,7 @@
 		<tbody>
 		<tr>
 			<td>M&eacute;dico</td>
+			<td>/GET</td>
 			<td>Ver información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -18,6 +20,7 @@
 		</tr>
 		<tr>
 			<td>M&eacute;dico</td>
+			<td>/GET/{id}</td>
 			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona / Esta mal implementado, busca dentro de la lista pero no solicita la información al servidor</td>
@@ -25,6 +28,7 @@
 		</tr>
 		<tr>
 			<td>M&eacute;dico</td>
+			<td>/DELETE/{id}</td>
 			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -32,16 +36,26 @@
 		</tr>
 		<tr>
 			<td>M&eacute;dico</td>
+			<td>/PUT/{id}</td>
 			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona/ A medias</td>
 			<td>Funciona/ A medias</td>
 			<td>La solicitud modifica adecuadamente la información del médico pero duplica el registro de especialidad en la base de datos, esto se debe a que la implementaci&oacute;n de la relaci&oacute;n entre m&eacute;dico y especializaci&oacute;n está mal hecha</td>
 		</tr>
 		<tr>
+			<td>M&eacute;dico</td>
+			<td>/POST/{id}</td>
+			<td>Crear un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona/ A medias</td>
+			<td>Funciona/ A medias</td>
+			<td>La solicitud crea adecuadamente la información del médico pero duplica el registro de especialidad en la base de datos cuando se crea un médico con la misma especialización, esto se debe a que la implementaci&oacute;n de la relaci&oacute;n entre m&eacute;dico y especializaci&oacute;n está mal hecha</td>
+		</tr>
+		<tr>
 			<td colspan="5"></td>
 		</tr>
 		<tr>
 			<td>Paciente</td>
+			<td>/GET</td>
 			<td>Ver información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -49,6 +63,7 @@
 		</tr>
 		<tr>
 			<td>Paciente</td>
+			<td>/GET/{id}</td>
 			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>No implementado</td>
@@ -56,6 +71,7 @@
 		</tr>
 		<tr>
 			<td>Paciente</td>
+			<td>/DELETE/{id}</td>
 			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>No implementado</td>
@@ -63,7 +79,16 @@
 		</tr>
 		<tr>
 			<td>Paciente</td>
+			<td>/PUT/{id}</td>
 			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td>N/A</td>
+		</tr>
+		<tr>
+			<td>Paciente</td>
+			<td>/POST</td>
+			<td>Crear la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -73,6 +98,7 @@
 		</tr>
 		<tr>
 			<td>Cita</td>
+			<td>/POST</td>
 			<td>Programar una cita</td>
 			<td>No Funciona</td>
 			<td>No Funciona</td>
@@ -80,6 +106,7 @@
 		</tr>
 		<tr>
 			<td>Cita</td>
+			<td>/GET</td>
 			<td>Ver información de una cita</td>
 			<td>Funciona</td>
 			<td>Funciona en el módulo de administrador/No Funciona Desde paciente</td>
@@ -87,6 +114,7 @@
 		</tr>
 		<tr>
 			<td>Cita</td>
+			<td>/DELETE/{id}</td>
 			<td>Cancelar una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -94,6 +122,7 @@
 		</tr>
 		<tr>
 			<td>Cita</td>
+			<td>/GET/{id}</td>
 			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona a medias</td>
@@ -101,6 +130,7 @@
 		</tr>
 		<tr>
 			<td>Cita</td>
+			<td>/PUT/{id}</td>
 			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -111,6 +141,7 @@
 		</tr>
 		<tr>
 			<td>Consultorio</td>
+			<td>/POST</td>
 			<td>Crear consultorio</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -118,6 +149,7 @@
 		</tr>
 		<tr>
 			<td>Consultorio</td>
+			<td>/PUT/{id}</td>
 			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -125,6 +157,7 @@
 		</tr>
 		<tr>
 			<td>Consultorio</td>
+			<td>/GET/{id}</td>
 			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona a medias</td>
@@ -132,6 +165,7 @@
 		</tr>
 		<tr>
 			<td>Consultorio</td>
+			<td>/DELETE/{id}</td>
 			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -142,6 +176,7 @@
 		</tr>
 		<tr>
 			<td>Especialidad</td>
+			<td>/POST</td>
 			<td>Crear una especialidad</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -149,6 +184,7 @@
 		</tr>
 		<tr>
 			<td>Especialidad</td>
+			<td>/PUT/{id}</td>
 			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -156,6 +192,7 @@
 		</tr>
 		<tr>
 			<td>Especialidad</td>
+			<td>/GET/{id}</td>
 			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>No implementado</td>
@@ -163,6 +200,7 @@
 		</tr>
 		<tr>
 			<td>Especialidad</td>
+			<td>/DELETE/{id}</td>
 			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -173,6 +211,7 @@
 		</tr>
 		<tr>
 			<td>Consultas Historicas</td>
+			<td>/POST</td>
 			<td>Agregar Una Consulta Historica</td>
 			<td>No Funciona</td>
 			<td>No funciona</td>
@@ -180,6 +219,7 @@
 		</tr>
 		<tr>
 			<td>Consultas Historicas</td>
+			<td>/GET</td>
 			<td>Consultar una consulta historica</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
@@ -187,6 +227,7 @@
 		</tr>
 		<tr>
 			<td>Consultas Historicas</td>
+			<td>/GET/{id}</td>
 			<td>Buscar una consulta historica</td>
 			<td>Funciona</td>
 			<td>No implementado</td>
@@ -194,6 +235,7 @@
 		</tr>
 		<tr>
 			<td>Consultas Historicas</td>
+			<td>/PUT/{id}</td>
 			<td>Actualizar una consulta historica</td>
 			<td>No Funciona</td>
 			<td>No funciona</td>
@@ -201,6 +243,7 @@
 		</tr>
 		<tr>
 			<td>Consultas Historicas</td>
+			<td>/DELETE/{id}</td>
 			<td>Borrar una consulta historica</td>
 			<td>Funciona</td>
 			<td>No implementado</td>

@@ -2,7 +2,7 @@
 	<thead>
 		<tr>
 			<td>Entidad</td>
-			<td>Servicio</td>
+			<td style="width: 100px;">Servicio</td>
 			<td>Requerimiento</td>
 			<td>Postman</td>
 			<td>Aplicaci&oacute;n Web</td>

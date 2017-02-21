@@ -49,11 +49,11 @@
 		</tr>
 		<tr>
 			<td>M&eacute;dico</td>
-			<td>/POST/{id}</td>
+			<td>/POST</td>
 			<td>Crear un doctor, una especialidad, un paciente, un consultorio o una cita</td>
-			<td>Funciona/ A medias</td>
-			<td>Funciona/ A medias</td>
-			<td>La solicitud crea adecuadamente la información del médico pero duplica el registro de especialidad en la base de datos cuando se crea un médico con la misma especialización, esto se debe a que la implementaci&oacute;n de la relaci&oacute;n entre m&eacute;dico y especializaci&oacute;n está mal hecha</td>
+			<td>Funciona</td>
+			<td>Funciona</td>
+			<td></td>
 		</tr>
 		<tr>
 			<td colspan="5"></td>

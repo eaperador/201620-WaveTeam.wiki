@@ -259,6 +259,8 @@
 
 <h2>ARCHIVOS MODIFICADOS</h2>
 
+<p><strong>Nota:</strong> color rojo para lineas eliminadas, color verde para lineas agregadas</p>
+
 <p><strong>citaDTO.java</strong></p>
 [[https://github.com/eaperador/201620-WaveTeam/blob/master/Archivos%20Modificados/archivo-citaDTO.PNG|alt=citaDTO.java]]
 

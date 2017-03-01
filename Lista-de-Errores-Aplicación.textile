@@ -18,7 +18,7 @@
 		<tr>
 			<td>M&eacute;dico</td>
 			<td>/GET</td>
-			<td>Ver información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Listar todos los doctores</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -26,7 +26,7 @@
 		<tr>
 			<td>M&eacute;dico</td>
 			<td>/GET/{id}</td>
-			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Buscar un doctor</td>
 			<td>Funciona</td>
 			<td>Funciona / Esta mal implementado, busca dentro de la lista pero no solicita la información al servidor</td>
 			<td>Se hace uso de las librerias de angular para realizar una busqueda dentro de la lista de médicos, pero no se usa el servicio GET al servidor</td>
@@ -34,7 +34,7 @@
 		<tr>
 			<td>M&eacute;dico</td>
 			<td>/DELETE/{id}</td>
-			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Eliminar un doctor</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -42,7 +42,7 @@
 		<tr>
 			<td>M&eacute;dico</td>
 			<td>/PUT/{id}</td>
-			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Actualizar la información de un doctor</td>
 			<td>Funciona/ A medias</td>
 			<td>Funciona/ A medias</td>
 			<td>La solicitud modifica adecuadamente la información del médico pero duplica el registro de especialidad en la base de datos, esto se debe a que la implementaci&oacute;n de la relaci&oacute;n entre m&eacute;dico y especializaci&oacute;n está mal hecha</td>
@@ -50,7 +50,7 @@
 		<tr>
 			<td>M&eacute;dico</td>
 			<td>/POST</td>
-			<td>Crear un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Crear un doctor</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td></td>
@@ -61,7 +61,7 @@
 		<tr>
 			<td>Paciente</td>
 			<td>/GET</td>
-			<td>Ver información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Listar todos los pacientes</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -69,7 +69,7 @@
 		<tr>
 			<td>Paciente</td>
 			<td>/GET/{id}</td>
-			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Buscar un paciente</td>
 			<td>Funciona</td>
 			<td>No implementado</td>
 			<td>N/A</td>
@@ -77,7 +77,7 @@
 		<tr>
 			<td>Paciente</td>
 			<td>/DELETE/{id}</td>
-			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Eliminar un paciente</td>
 			<td>Funciona</td>
 			<td>No implementado</td>
 			<td>N/A</td>
@@ -85,7 +85,7 @@
 		<tr>
 			<td>Paciente</td>
 			<td>/PUT/{id}</td>
-			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Actualizar la información de un paciente</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -93,7 +93,7 @@
 		<tr>
 			<td>Paciente</td>
 			<td>/POST</td>
-			<td>Crear la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Crear la información de un paciente</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -112,7 +112,7 @@
 		<tr>
 			<td>Cita</td>
 			<td>/GET</td>
-			<td>Ver información de una cita</td>
+			<td>Listar todas las citas</td>
 			<td>Funciona</td>
 			<td>Funciona en el módulo de administrador/No Funciona Desde paciente</td>
 			<td>Cuando se llama al paciente carga unas citas dummy, no esta implementado el llamado al servicio correcto</td>
@@ -128,7 +128,7 @@
 		<tr>
 			<td>Cita</td>
 			<td>/GET/{id}</td>
-			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Buscar una cita</td>
 			<td>Funciona</td>
 			<td>Funciona a medias</td>
 			<td>Se hace uso de las librerias de angular para realizar una busqueda dentro de la lista de citas pero no se usa el servicio GET al servidor</td>
@@ -136,7 +136,7 @@
 		<tr>
 			<td>Cita</td>
 			<td>/PUT/{id}</td>
-			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Actualizar la información de una cita</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -155,7 +155,7 @@
 		<tr>
 			<td>Consultorio</td>
 			<td>/PUT/{id}</td>
-			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Actualizar la información de un consultorio</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -163,7 +163,7 @@
 		<tr>
 			<td>Consultorio</td>
 			<td>/GET/{id}</td>
-			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Buscar un consultorio</td>
 			<td>Funciona</td>
 			<td>Funciona a medias</td>
 			<td>Se hace uso de las librerias de angular para realizar una busqueda dentro de la lista de citas pero no se usa el servicio GET al servidor</td>
@@ -171,7 +171,7 @@
 		<tr>
 			<td>Consultorio</td>
 			<td>/DELETE/{id}</td>
-			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Eliminar un consultorio</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -190,7 +190,7 @@
 		<tr>
 			<td>Especialidad</td>
 			<td>/PUT/{id}</td>
-			<td>Actualizar la información de un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Actualizar la información de una especialidad</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -198,7 +198,7 @@
 		<tr>
 			<td>Especialidad</td>
 			<td>/GET/{id}</td>
-			<td>Buscar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Buscar una especialidad</td>
 			<td>Funciona</td>
 			<td>No implementado</td>
 			<td>No se realizo la Implementación del modulo de consulta de especialidad</td>
@@ -206,7 +206,7 @@
 		<tr>
 			<td>Especialidad</td>
 			<td>/DELETE/{id}</td>
-			<td>Eliminar un doctor, una especialidad, un paciente, un consultorio o una cita</td>
+			<td>Eliminar una especialidad</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>
@@ -225,7 +225,7 @@
 		<tr>
 			<td>Consultas Historicas</td>
 			<td>/GET</td>
-			<td>Consultar una consulta historica</td>
+			<td>Listar todas las consultas historicas</td>
 			<td>Funciona</td>
 			<td>Funciona</td>
 			<td>N/A</td>

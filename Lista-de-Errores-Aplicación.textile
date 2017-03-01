@@ -261,3 +261,15 @@
 
 <p><strong>citaDTO.java</strong></p>
 [[https://github.com/eaperador/201620-WaveTeam/blob/master/Archivos%20Modificados/archivo-citaDTO.PNG|alt=citaDTO.java]]
+
+<p><strong>citas.create.html</strong></p>
+[[https://github.com/eaperador/201620-WaveTeam/blob/master/Archivos%20Modificados/archivo-citas.create.html.png|alt=citas.create.html]]
+
+<p><strong>citas.ctrl.js</strong></p>
+[[https://github.com/eaperador/201620-WaveTeam/blob/master/Archivos%20Modificados/archivo-citas.ctrl.js.png|alt=citas.ctrl.js]]
+
+<p><strong>doctorLogic.java</strong></p>
+[[https://github.com/eaperador/201620-WaveTeam/blob/master/Archivos%20Modificados/archivo-doctorLogic.PNG|alt=doctorLogic.java]]
+
+<p><strong>index.html</strong></p>
+[[https://github.com/eaperador/201620-WaveTeam/blob/master/Archivos%20Modificados/archivo-index.html.png|alt=index.html]]
